@@ -33,7 +33,8 @@
 </script>--%>
 
 <div class="container mb">
-  <r-pronote-summary 
+  <r-pronote-summary
+    detail-link='${detailLink[0]}'
     pronote-api-url="${pronoteApiUrl[0]}"
   >
   </r-pronote-summary>
